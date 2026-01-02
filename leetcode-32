@@ -1,0 +1,15 @@
+import java.util.HashSet;
+
+class Solution {
+    public int repeatedNTimes(int[] nums) {
+        HashSet<Integer> set = new HashSet<>();
+        
+        for (int num : nums) {
+            // If already present, it's the repeated element
+            if (!set.add(num)) {
+                return num;
+            }
+        }
+        return -1; // Should never reach here
+    }
+}
